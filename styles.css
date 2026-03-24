@@ -1,4 +1,4 @@
-<style>
+
   :root {
     --gold:   #d4a827;
     --sand:   #f0c96b;
@@ -158,10 +158,9 @@
     color: #ffe566;
   }
 
-  #lime {
+  #limeHilite{
     color: #c8ff5a;
-  };
-
+  }
 
   .hero-sub {
     font-size: 23px;
@@ -689,5 +688,3 @@
     background: transparent !important;
     background-color: transparent !important;
   }
-
-</style>
